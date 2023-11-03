@@ -1,3 +1,5 @@
+Users:
+
 | name            | type     | validations               |
 |-----------------|----------|---------------------------|
 | id              | bigInt   | not null, primary key     |
@@ -7,3 +9,33 @@
 | session_token   | string   | not null, indexed, unique |
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
+
++ username and session_token will be indexed for searching. They will also be unique.
++ users has_many posts and comments. Extras: has_many likes.
+
+Posts:
+
+| name       | type     | validations                    |
+|------------|----------|--------------------------------|
+| id         | bigInt   | not null, primary key          |
+| body       | text     | not null                       |
+| author_id  | integer  | not null, indexed, foreign key |
+| created_at | datetime | not null                       |
+| updated_at | datetime | not null                       |
+
++ author_id is used to reference a user.
++ belongs_to a user.
+
+Comments:
+
+| name       | type     | validations                    |
+|------------|----------|--------------------------------|
+| id         | bigInt   | not null, primary key          |
+| user_id    | integer  | not null, indexed, foreign key |
+| post_id    | integer  | not null, indexed, foreign key |
+| created_at | datetime | not null                       |
+| updated_at | datetime | not null                       |
+
++ user_id is used to reference a user.
++ post_id is used to reference a post.
++ belongs_to a user and a post
