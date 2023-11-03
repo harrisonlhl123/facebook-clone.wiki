@@ -2,7 +2,7 @@ Users:
 
 | name            | type     | validations               |
 |-----------------|----------|---------------------------|
-| id              | bigInt   | not null, primary key     |
+| id              | integer  | not null, primary key     |
 | username        | string   | not null, indexed, unique |
 | email           | string   | not null, unique          |
 | password_digest | string   | not null                  |
@@ -17,7 +17,7 @@ Posts:
 
 | name       | type     | validations                    |
 |------------|----------|--------------------------------|
-| id         | bigInt   | not null, primary key          |
+| id         | integer  | not null, primary key          |
 | body       | text     | not null                       |
 | author_id  | integer  | not null, indexed, foreign key |
 | created_at | datetime | not null                       |
@@ -30,7 +30,7 @@ Comments:
 
 | name       | type     | validations                    |
 |------------|----------|--------------------------------|
-| id         | bigInt   | not null, primary key          |
+| id         | integer  | not null, primary key          |
 | user_id    | integer  | not null, indexed, foreign key |
 | post_id    | integer  | not null, indexed, foreign key |
 | created_at | datetime | not null                       |
