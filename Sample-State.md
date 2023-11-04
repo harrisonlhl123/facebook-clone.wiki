@@ -1,40 +1,45 @@
 ```js
 {
   entities: {
-    chirps: {
+    posts: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        body: "First day of App Academy! I feel very excited!",
+        authorId: 10,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        body: "Thanksgiving can't come sooner.",
+        authorId: 9,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        body: "Feeling exhausted, might take the day off.",
+        authorId: 8,
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
+      10: {
+        id: 10,
+        email: "harrison@aa.io",
         imgUrl: null       
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      9: {
+        id: 9,
+        email: "allon@aa.io",
+        imgUrl: null
+      }
+      8: {
+        id: 8,
+        email: "spencer@aa.io",
+        imgUrl: null
       }
     },
-    likes: {
+    comments: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           userId: 10,
+           postId: 1
         }
     }
   },
@@ -43,9 +48,9 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Invalid email or password"],
+    postForm: ["Posts can't be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 9 }
 }
 ```
