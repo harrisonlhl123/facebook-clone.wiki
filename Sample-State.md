@@ -9,7 +9,7 @@
       },
       2: {
         id: 2,
-        body: "Thanksgiving can't come sooner.",
+        body: "Thanksgiving can't come sooner!",
         authorId: 9,
       },
       3: {
