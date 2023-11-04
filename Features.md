@@ -2,7 +2,7 @@
 
 This is a Facebook clone and here are the planned features:
 
-### `1) Planning and hosting how this project will be implemented.(11/10)`
+### `1) Planning phase.(11/10)`
 + Make a plan on how each feature will be implemented.
 + Ensure the website is up and running.
 
