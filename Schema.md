@@ -1,4 +1,6 @@
-# `Users:`
+# `Postgres Database Schema`
+
+### `Users:`
 
 | name            | type     | validations               |
 |-----------------|----------|---------------------------|
@@ -14,7 +16,7 @@
 + username and session_token will be indexed for searching. They will also be unique.
 + users has_many posts and comments. Extras: has_many likes.
 
-Posts:
+### `Posts:`
 
 | name       | type     | validations                    |
 |------------|----------|--------------------------------|
@@ -27,7 +29,7 @@ Posts:
 + author_id is used to reference a user.
 + belongs_to a user.
 
-Comments:
+### `Comments:`
 
 | name       | type     | validations                    |
 |------------|----------|--------------------------------|
