@@ -17,3 +17,7 @@
 + ```GET /api/posts/:id``` - Returns a post after it's been filtered by data/params
 
 ### `Comments`
++ ```POST /api/comments``` - Creates a comment
++ ```DELETE /api/comments/:id``` - Deletes a comment
++ ```PATCH /api/comments/:id``` - Edits a comment
+
