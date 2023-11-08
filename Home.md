@@ -5,5 +5,5 @@ Facebook-Clone Live Site
 + [Features](Features)
 + [Schema](Schema)
 + [Sample State](Sample%20State)
-+ Frontend Routes and Components
++ Frontend Routes
 + Backend Routes
