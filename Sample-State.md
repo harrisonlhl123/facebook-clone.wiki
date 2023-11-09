@@ -4,17 +4,17 @@
     posts: {
       1: {
         id: 1,
-        body: "First day of App Academy! I feel very excited!",
+        body: "First day of App Academy! Feeling excited!",
         authorId: 10,
       },
       2: {
         id: 2,
-        body: "Thanksgiving can't come sooner!",
+        body: "Happy Thanksgiving!",
         authorId: 9,
       },
       3: {
         id: 3,
-        body: "Feeling exhausted, might take the day off.",
+        body: "Merry Christmas and Happy New Year!",
         authorId: 8,
       }
     },
