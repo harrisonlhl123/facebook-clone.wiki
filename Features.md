@@ -29,7 +29,7 @@ This is a Facebook clone and here are the planned features:
 + The other user can accept the friend request.
 + After the first two event occurs, the two users are now friends.
 
-### `6) Production README.(11/21)`
+### `7) Production README.(11/21)`
 
 ## `Extras:`
 Likes, Search, Notifications, comments on comments, messaging, posting pictures.
