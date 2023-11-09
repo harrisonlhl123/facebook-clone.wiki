@@ -28,7 +28,7 @@
         id: 9,
         email: "allon@aa.io",
         imgUrl: null
-      }
+      },
       8: {
         id: 8,
         email: "spencer@aa.io",
@@ -40,6 +40,18 @@
            id: 1, 
            userId: 10,
            postId: 1
+        }
+    }
+    friends: {
+        1: {
+           id: 1, 
+           userId: 10,
+           friendId: 9
+        },
+        2: {
+           id: 2, 
+           userId: 9,
+           friendId: 8
         }
     }
   },
