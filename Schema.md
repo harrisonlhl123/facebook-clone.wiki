@@ -23,13 +23,13 @@
 
 ### `Posts:`
 
-| name       | type     | validations                    |
-|------------|----------|--------------------------------|
-| id         | bigInt   | not null, primary key          |
-| body       | text     | not null                       |
-| author_id  | bigInt   | not null, indexed, foreign key |
-| created_at | datetime | not null                       |
-| updated_at | datetime | not null                       |
+| name             | type     | validations                    |
+|------------------|----------|--------------------------------|
+| ```id```         | bigInt   | not null, primary key          |
+| ```body```       | text     | not null                       |
+| ```author_id```  | bigInt   | not null, indexed, foreign key |
+| ```created_at``` | datetime | not null                       |
+| ```updated_at``` | datetime | not null                       |
 
 + author_id is used to reference a user
 + belongs_to  user
@@ -37,14 +37,14 @@
 
 ### `Comments:`
 
-| name       | type     | validations                    |
-|------------|----------|--------------------------------|
-| id         | integer  | not null, primary key          |
-| user_id    | integer  | not null, indexed, foreign key |
-| post_id    | integer  | not null, indexed, foreign key |
-| body       | string   | not null                       |
-| created_at | datetime | not null                       |
-| updated_at | datetime | not null                       |
+| name             | type     | validations                    |
+|------------------|----------|--------------------------------|
+| ```id```         | integer  | not null, primary key          |
+| ```user_id```    | integer  | not null, indexed, foreign key |
+| ```post_id```    | integer  | not null, indexed, foreign key |
+| ```body```       | string   | not null                       |
+| ```created_at``` | datetime | not null                       |
+| ```updated_at``` | datetime | not null                       |
 
 + user_id is used to reference a user.
 + post_id is used to reference a post
@@ -53,13 +53,13 @@
 
 ### `Friending:`
 
-| name       | type     | validations                    |
-|------------|----------|--------------------------------|
-| id         | bigInt   | not null, primary key          |
-| user_id    | bigInt   | not null, indexed, foreign key |
-| friend_id  | bigInt   | not null, indexed, foreign key |
-| created_at | datetime | not null                       |
-| updated_at | datetime | not null                       |
+| name             | type     | validations                    |
+|------------------|----------|--------------------------------|
+| ```id```         | bigInt   | not null, primary key          |
+| ```user_id```    | bigInt   | not null, indexed, foreign key |
+| ```friend_id```  | bigInt   | not null, indexed, foreign key |
+| ```created_at``` | datetime | not null                       |
+| ```updated_at``` | datetime | not null                       |
 
 + user_id is used to reference a user
 + friend_id is used to reference another user
