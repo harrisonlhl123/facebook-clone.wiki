@@ -1,5 +1,10 @@
 # `Backend Routes`
 
+## `HTML`
++ ```GET / - StaticPagesController#FrontendIndex```
+
+## `API Endpoints`
+
 ### `Users`
 + ```POST /api/users``` - Creates a new user
 + ```GET /api/users/:id``` - Gets one user based on their ID
