@@ -15,11 +15,11 @@
 | ```created_at```      | datetime | not null                  |
 | ```updated_at```      | datetime | not null                  |
 
-+ email indexed and unique 
-+ session_token indexed and unique
-+ has_many posts 
-+ has_many comments
-+ has_many friends
++ ```email``` indexed and unique 
++ ```session_token``` indexed and unique
++ ```has_many :posts```
++ ```has_many :comments```
++ ```has_many :friends```
 
 ### `Posts:`
 
@@ -31,9 +31,9 @@
 | ```created_at``` | datetime | not null                       |
 | ```updated_at``` | datetime | not null                       |
 
-+ author_id is used to reference a user
-+ belongs_to  user
-+ has_many comments
++ ```author_id``` is used to reference a ```user```
++ ```belongs_to user```
++ ```has_many comments```
 
 ### `Comments:`
 
@@ -46,10 +46,10 @@
 | ```created_at``` | datetime | not null                       |
 | ```updated_at``` | datetime | not null                       |
 
-+ user_id is used to reference a user.
-+ post_id is used to reference a post
-+ belongs_to user
-+ belongs_to post
++ ```user_id``` is used to reference a ```user```
++ ```post_id``` is used to reference a ```post```
++ ```belongs_to user```
++ ```belongs_to post```
 
 ### `Friending:`
 
@@ -61,11 +61,11 @@
 | ```created_at``` | datetime | not null                       |
 | ```updated_at``` | datetime | not null                       |
 
-+ user_id is used to reference a user
-+ friend_id is used to reference another user
-+ belongs_to user
-+ belongs_to friend
-+ [user_id, friend_id] are indexed and unique
++ ```user_id``` is used to reference a ```user```
++ ```friend_id``` is used to reference another ```user```
++ ```belongs_to user```
++ ```belongs_to friend```
++ ```[user_id, friend_id]``` are indexed and unique
 
 
 
