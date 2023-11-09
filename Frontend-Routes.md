@@ -14,8 +14,8 @@
 + ```/users/:userId```
   + ```PostForm```
   + ```PostsIndex```
-      + ```Comments```
-      + ```CommentsForm```
+    + ```Comments```
+    + ```CommentsForm```
   + ```AllFriends```
   + ```BioForm```
 
