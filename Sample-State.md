@@ -22,16 +22,28 @@
       10: {
         id: 10,
         email: "harrison@aa.io",
+        firstName: "Harrison",
+        lastName: "Liang",
+        birthday: 1-30-1999,
+        gender: "Male",
         imgUrl: null       
       },
       9: {
         id: 9,
         email: "allon@aa.io",
+        firstName: "Allon",
+        lastName: "Nam",
+        birthday: 12-12-1992,
+        gender: "Male",
         imgUrl: null
       },
       8: {
         id: 8,
         email: "spencer@aa.io",
+        firstName: "Spencer",
+        lastName: "Heywood",
+        birthday: 10-10-1995,
+        gender: "Male",
         imgUrl: null
       }
     },
@@ -55,6 +67,7 @@
         }
     }
   },
+
   ui: {
     loading: true/false,
     modal: true/false
