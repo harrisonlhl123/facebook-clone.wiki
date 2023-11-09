@@ -5,12 +5,14 @@
       1: {
         id: 1,
         body: "First day of App Academy! Feeling excited!",
-        authorId: 10
+        authorId: 10,
+        comments: [1]
       },
       2: {
         id: 2,
         body: "Happy Thanksgiving!",
-        authorId: 9
+        authorId: 9,
+        comments: [2]
       },
       3: {
         id: 3,
@@ -51,7 +53,14 @@
         1: {
            id: 1, 
            userId: 10,
-           postId: 1
+           postId: 1,
+           body: "Gobble gobble!"
+        },
+        2: {
+           id: 2, 
+           userId: 9,
+           postId: 2,
+           body: "Good luck!"
         }
     }
     friends: {
