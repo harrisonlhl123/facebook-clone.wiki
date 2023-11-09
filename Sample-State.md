@@ -5,17 +5,17 @@
       1: {
         id: 1,
         body: "First day of App Academy! Feeling excited!",
-        authorId: 10,
+        authorId: 10
       },
       2: {
         id: 2,
         body: "Happy Thanksgiving!",
-        authorId: 9,
+        authorId: 9
       },
       3: {
         id: 3,
         body: "Merry Christmas and Happy New Year!",
-        authorId: 8,
+        authorId: 8
       }
     },
     users: {
