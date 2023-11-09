@@ -2,8 +2,7 @@
 
 This is a Facebook clone and here are the planned features:
 
-### `1) Planning phase.(11/10)`
-+ Make a plan on how each feature will be implemented.
+### `1) Hosting.(11/10)`
 + Ensure the website is up and running.
 
 ### `2) Users can create an account, login, and there will be a demo user.(11/11-11/13)`
@@ -22,6 +21,8 @@ This is a Facebook clone and here are the planned features:
 ### `5) Users can post and comment on each others' wall.(11/19-11/21)`
 + If two users are friends, they can post on each other's walls. 
 + if two users are friends, they can comment on each other's walls.
+
+### `6) Production README.(11/21)`
 
 ## `Extras:`
 Likes, Search, Notifications, comments on comments, messaging, posting pictures.
