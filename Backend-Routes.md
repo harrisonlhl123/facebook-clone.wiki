@@ -26,3 +26,7 @@
 + ```DELETE /api/comments/:id``` - Deletes a comment
 + ```PATCH /api/comments/:id``` - Edits a comment
 
+### `Friending`
++ ```POST /api/friends``` - Creates a friend connection between two users
++ ```DELETE /api/friends/:id``` - Deletes a friend connection between two users
+
