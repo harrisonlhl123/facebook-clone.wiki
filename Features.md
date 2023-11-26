@@ -24,12 +24,12 @@ This is a Facebook clone and here are the planned features:
 + Users can edit their comment.
 + Users can delete their comment.
 
-### `6) Friending.(11/20-11/21)`
-+ A user can go to another user's profile and request to be their friend.
-+ The other user can accept the friend request.
-+ After the first two event occurs, the two users are now friends.
+### `6) Likes.(11/20-11/21)`
++ Users who are logged in can like posts.
++ Users who are logged in can like comments.
++ Users can unlike a post or comment.
 
 ### `7) Production README.(11/21)`
 
 ## `Extras:`
-Likes, Search, Notifications, comments on comments, messaging, posting pictures.
+Friending, Search, Notifications, comments on comments, messaging, posting pictures.
